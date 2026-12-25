@@ -114,3 +114,4 @@ Light touch updates so the public Prism demo stays marked current.
 - 2026-12-22 - Daily activity stamp (Prism intake demo).
 - 2026-12-23 - Daily activity stamp (Prism intake demo).
 - 2026-12-24 - Daily activity stamp (Prism intake demo).
+- 2026-12-25 - Daily activity stamp (Prism intake demo).
